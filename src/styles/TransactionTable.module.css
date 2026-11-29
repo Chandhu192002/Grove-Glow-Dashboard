@@ -1,0 +1,269 @@
+.card {
+  composes: card from './shared.module.css';
+}
+
+.top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  composes: cardTitle from './shared.module.css';
+  font-size: 22px;
+}
+
+.count {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.fieldLabel {
+  composes: fieldLabel from './shared.module.css';
+}
+
+.control {
+  composes: control from './shared.module.css';
+}
+
+.button {
+  composes: button from './shared.module.css';
+}
+
+.search .control {
+  width: 200px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table thead th {
+  padding: 4px 12px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table thead th:first-child {
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.table thead th:last-child {
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.sortButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 4px;
+  margin-left: -4px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sortButton:hover {
+  background: var(--border);
+  color: var(--heading);
+}
+
+.sortButton:active {
+  background: var(--sage);
+  color: #173c32;
+}
+
+.arrow {
+  font-size: 10px;
+}
+
+.table tbody th,
+.table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table tbody tr:hover {
+  background: var(--surface-2);
+}
+
+.rowHeader {
+  font-weight: 600;
+  color: var(--heading);
+  white-space: nowrap;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.product {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Product name / date shown under the order id once their columns collapse. */
+.subline,
+.subdate {
+  display: none;
+  margin-top: 2px;
+  white-space: normal;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.mobileSort {
+  display: none;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-2);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.emptyTitle {
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.emptyText {
+  margin-bottom: var(--space-1);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Region/Qty collapse first, then Product/Channel (product name moves under the order id). */
+@media (max-width: 1400px) {
+  .hideLaptop {
+    display: none;
+  }
+}
+
+@media (max-width: 1060px) {
+  .hideTablet {
+    display: none;
+  }
+
+  .subline {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
+  .search {
+    flex: 1 1 100%;
+  }
+
+  .search .control {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: var(--space-2);
+  }
+
+  .controls {
+    width: 100%;
+  }
+
+  .field:not(.search) {
+    flex: 1 1 calc(50% - 6px);
+  }
+
+  .field .control {
+    width: 100%;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  .table thead th,
+  .table tbody th,
+  .table tbody td {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hideMobile {
+    display: none;
+  }
+
+  .subdate {
+    display: block;
+  }
+
+  .mobileSort {
+    display: grid;
+    flex: 1 1 100%;
+  }
+
+  .table thead th,
+  .table tbody th,
+  .table tbody td {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  .table tbody th,
+  .table tbody td {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .card {
+    padding: 12px;
+  }
+}
+
+/* Compact density (Settings). Declared last so it overrides the responsive padding above. */
+.compact .table tbody th,
+.compact .table tbody td {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}

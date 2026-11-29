@@ -1,0 +1,295 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: var(--space-3) var(--space-2);
+  background: var(--sidebar);
+  color: var(--sidebar-text);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.logo {
+  flex: none;
+  width: 36px;
+  height: 36px;
+}
+
+.brandName {
+  flex: 1;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.collapse {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--sidebar-muted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.collapse:hover {
+  background: var(--sidebar-hover);
+  color: var(--sidebar-text);
+}
+
+.collapse:focus-visible,
+.link:focus-visible,
+.themeOption:focus-visible,
+.themeIcon:focus-visible {
+  outline-color: var(--sage);
+}
+
+.nav {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.group + .group {
+  margin-top: var(--space-3);
+}
+
+.groupLabel {
+  padding: 0 12px;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sidebar-muted);
+}
+
+.list {
+  display: grid;
+  gap: 4px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  color: var(--sidebar-text);
+  font-size: 15px;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.link:hover {
+  background: var(--sidebar-hover);
+}
+
+.link:active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.active {
+  background: var(--sidebar-active);
+  font-weight: 600;
+}
+
+.icon {
+  flex: none;
+}
+
+.footer {
+  padding-top: var(--space-2);
+}
+
+.themePill {
+  display: flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.themeOption {
+  display: inline-flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sidebar-muted);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.themeOption:hover:not([aria-pressed='true']) {
+  color: var(--sidebar-text);
+}
+
+.themeOption[aria-pressed='true'] {
+  background: var(--sage);
+  color: #173c32;
+}
+
+.themeIcon {
+  display: none;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--sidebar-text);
+  cursor: pointer;
+}
+
+.themeIcon:hover {
+  background: var(--sidebar-hover);
+}
+
+/* Collapsed (user choice on desktop) and tablet: icon rail. */
+.collapsed .brandName,
+.collapsed .label,
+.collapsed .groupLabel,
+.collapsed .themePill {
+  display: none;
+}
+
+.collapsed .themeIcon {
+  display: grid;
+}
+
+.collapsed {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.collapsed .brand {
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+}
+
+.collapsed .link {
+  justify-content: center;
+  padding: 0;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .brandName,
+  .label,
+  .groupLabel,
+  .themePill,
+  .collapse {
+    display: none;
+  }
+
+  .themeIcon {
+    display: grid;
+  }
+
+  .brand {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .link {
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+/* Mobile: fixed bottom navigation bar. */
+@media (max-width: 600px) {
+  .sidebar {
+    position: fixed;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    flex-direction: row;
+    height: auto;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
+  }
+
+  .brand,
+  .footer,
+  .groupLabel {
+    display: none;
+  }
+
+  .nav {
+    display: flex;
+    flex: 1;
+    overflow: visible;
+  }
+
+  .group {
+    display: flex;
+    flex: 1;
+  }
+
+  /* Menu has four items and Tools one, so give the groups proportional widths. */
+  .group:first-child {
+    flex: 4;
+  }
+
+  .group + .group {
+    margin-top: 0;
+  }
+
+  .list {
+    display: flex;
+    flex: 1;
+    gap: 2px;
+  }
+
+  .list > li {
+    flex: 1;
+  }
+
+  .link {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-height: 52px;
+    font-size: 11px;
+  }
+
+  .label {
+    display: block;
+  }
+
+  .collapsed .label {
+    display: block;
+  }
+}
+
+@media (max-width: 360px) {
+  .link {
+    font-size: 10px;
+  }
+}

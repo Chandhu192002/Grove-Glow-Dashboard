@@ -1,0 +1,10 @@
+{
+  "gross_sales_inr": 67006,
+  "completed_orders": 67,
+  "average_order_value_inr": 1000.09,
+  "units_sold": 134,
+  "pending_orders": 20,
+  "refunded_orders": 9,
+  "transactions_total": 96,
+  "calculation_basis": "Only Completed transactions contribute to Gross Sales, AOV and Units Sold."
+}

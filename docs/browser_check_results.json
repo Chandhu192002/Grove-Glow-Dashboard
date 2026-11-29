@@ -1,0 +1,467 @@
+{
+ "load": {
+  "rows": 96,
+  "kpis": [
+   "Gross sales=\u20b967,006",
+   "Completed orders=67",
+   "Avg. order value=\u20b91,000.09",
+   "Units sold=134"
+  ],
+  "svg_charts": 7,
+  "banner": "Retail is your strongest channel",
+  "kpi_deltas": [
+   "\u221223.0%Down 23.0 percentOct vs Sep",
+   "\u221228.6%Down 28.6 percentOct vs Sep",
+   "+7.8%Up 7.8 percentOct vs Sep",
+   "\u221223.3%Down 23.3 percentOct vs Sep"
+  ],
+  "bell_label": "Notifications, 2 unread",
+  "topbar_sticky": "sticky"
+ },
+ "hover": {
+  "sort_button": [
+   "rgba(0, 0, 0, 0)",
+   "rgb(218, 230, 220)",
+   true
+  ],
+  "table_row": [
+   "rgba(0, 0, 0, 0)",
+   "rgb(243, 247, 238)",
+   true
+  ],
+  "nav_link": [
+   "rgba(0, 0, 0, 0)",
+   "rgba(255, 255, 255, 0.12)",
+   true
+  ],
+  "export_button": [
+   "rgb(255, 255, 255)",
+   "rgb(28, 107, 88)",
+   true
+  ],
+  "stat_card_lift": "matrix(1, 0, 0, 1, 0, -2)"
+ },
+ "inline_style_scan": {
+  "outside_charts": [
+   "INPUT ",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "DIV width: 100%; height: 100%; min-width: 0px;",
+   "DIV width: 0px; height: 0px; overflow: visible;",
+   "INPUT ",
+   "SPAN position: absolute; top: -20000px; left: 0px; padding: 0px; margin: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; white-space: pre; fill: rgb(91, 108, 100); font-size: 12px; letter-spacing: normal;"
+  ],
+  "inside_charts_injected_by_recharts": 122
+ },
+ "period_oct": {
+  "rows": 23,
+  "expected_rows": 23,
+  "kpis": [
+   "Gross sales=\u20b916,547",
+   "Completed orders=15",
+   "Avg. order value=\u20b91,103.13",
+   "Units sold=33"
+  ],
+  "expected_gross": 16547,
+  "subtitle": "Operations / Dashboard \u00b7 October 2026",
+  "month_disabled": true,
+  "validation_note_hidden": true,
+  "count_text": "Showing 23 of 23 transactions"
+ },
+ "period_nov_delta": "Gross sales\u20b97,793\u221224.2%Down 24.2 percentvs Oct (days 1\u201318)",
+ "period_all_restored": {
+  "rows": 96,
+  "kpis": [
+   "Gross sales=\u20b967,006",
+   "Completed orders=67",
+   "Avg. order value=\u20b91,000.09",
+   "Units sold=134"
+  ]
+ },
+ "sales_chart": {
+  "sr_rows_month_orders": 4,
+  "sr_values": [
+   "August 202622",
+   "September 202621",
+   "October 202615",
+   "November 20269"
+  ],
+  "month_pressed": "true",
+  "week_total": 67006
+ },
+ "search": {
+  "status_text": "1 matching order",
+  "rows_after_pick": 1,
+  "hash": "#transactions",
+  "table_query": "TXN-260003",
+  "no_match_text": "No matching orders",
+  "escape_closes": true,
+  "enter_rows_serum": 12
+ },
+ "notifications": {
+  "items": [
+   "20 orders pending\u20b919,740 awaiting completion",
+   "9 orders refunded\u20b913,382 returned to customers",
+   "Metrics validatedTotals match the reference summary"
+  ],
+  "rows_after_pending": 20,
+  "status_select": "Pending",
+  "badge_after": "Notifications"
+ },
+ "account": {
+  "open": true,
+  "escape_closes": true,
+  "focus_returned": "Account menu"
+ },
+ "theme": {
+  "attr": "dark",
+  "body_bg": "rgb(13, 24, 20)",
+  "persisted_after_reload": "dark"
+ },
+ "sidebar": {
+  "expanded": 244,
+  "collapsed": 78
+ },
+ "checklist": {
+  "rendered_ids": 96,
+  "unique_ids": 96,
+  "status_labels": [
+   "Completed",
+   "Pending",
+   "Refunded"
+  ],
+  "empty_message": true,
+  "table_gone_when_empty": true,
+  "rows_after_clear": 96
+ },
+ "table": {
+  "amount_asc": true,
+  "amount_desc": true
+ },
+ "export": {
+  "filename": "grove-glow-transactions.csv",
+  "lines": 10,
+  "header": [
+   "Order ID",
+   "Date",
+   "Product",
+   "SKU",
+   "Category",
+   "Channel",
+   "Region",
+   "Quantity",
+   "Unit price (INR)",
+   "Total (INR)",
+   "Status"
+  ],
+  "all_refunded": true,
+  "sorted_desc_total": true,
+  "all_rows_lines": 97
+ },
+ "console_overview": [],
+ "req": {
+  "rendered": 96,
+  "unique_ids": 96,
+  "first_last": [
+   "TXN-260006",
+   "TXN-260085"
+  ],
+  "status_Completed": [
+   67,
+   [
+    "Completed"
+   ]
+  ],
+  "status_Pending": [
+   20,
+   [
+    "Pending"
+   ]
+  ],
+  "status_Refunded": [
+   9,
+   [
+    "Refunded"
+   ]
+  ],
+  "status_labels_all": [
+   "Completed",
+   "Pending",
+   "Refunded"
+  ],
+  "channel_Website": [
+   32,
+   true
+  ],
+  "channel_Marketplace": [
+   32,
+   true
+  ],
+  "channel_Retail": [
+   32,
+   true
+  ],
+  "completed_and_retail": 23,
+  "date_asc": [
+   true,
+   "ascending",
+   "01 Aug 2026",
+   "18 Nov 2026"
+  ],
+  "date_desc": [
+   true,
+   "descending",
+   "18 Nov 2026",
+   "01 Aug 2026"
+  ],
+  "amount_asc_keyboard_enter": [
+   true,
+   199,
+   3597
+  ],
+  "amount_desc_keyboard_space": [
+   true,
+   3597,
+   199
+  ],
+  "empty_state": [
+   true,
+   "Showing 0 of 96 transactions",
+   0
+  ],
+  "after_clear_rows": 96,
+  "focus_ring_on_sort_button": [
+   "none",
+   "3px"
+  ]
+ },
+ "products": {
+  "cards": 8,
+  "badges": [
+   "Top revenue",
+   "Most refunds",
+   "Bestseller"
+  ],
+  "first_card": "Sleep Ritual Kit",
+  "skincare_cards": 2,
+  "first_az": "Aloe Hydration Gel",
+  "table_rows": 2,
+  "view_orders_hash": "#transactions",
+  "view_orders_rows": 12,
+  "view_orders_query": "Sleep Ritual Kit"
+ },
+ "insights": {
+  "gauges": [
+   "Completion rate: 69.8 percent",
+   "Value realised: 66.9 percent",
+   "Refund rate: 9.4 percent"
+  ],
+  "bar_cards": 4,
+  "stack_sr_rows": 4
+ },
+ "settings": {
+  "validation_hidden": true,
+  "compact_pad": "6px",
+  "reset_pad": "12px",
+  "reset_validation": true
+ },
+ "keyboard_tab_sequence": [
+  "Skip to main content|solid 3px",
+  "Collapse sidebar|solid 3px",
+  "Overview|solid 3px",
+  "Transactions|solid 3px",
+  "Products|solid 3px",
+  "Insights|solid 3px",
+  "Settings|solid 3px",
+  "Light|solid 3px",
+  "Dark|solid 3px"
+ ],
+ "console_all": [],
+ "deeplink": {
+  "insights": "Insights",
+  "bogus": "Sales overview",
+  "back": "Overview"
+ },
+ "matrix": {
+  "light_1440": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 244,
+   "sidebar_bottom_bar": false,
+   "cards_per_row": 4,
+   "table_internal_scroll": [
+    1082,
+    1082
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "light_1024": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 244,
+   "sidebar_bottom_bar": false,
+   "cards_per_row": 2,
+   "table_internal_scroll": [
+    666,
+    666
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "light_768": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 78,
+   "sidebar_bottom_bar": false,
+   "cards_per_row": 2,
+   "table_internal_scroll": [
+    592,
+    592
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "light_390": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 390,
+   "sidebar_bottom_bar": true,
+   "cards_per_row": 1,
+   "table_internal_scroll": [
+    324,
+    324
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "light_320": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 320,
+   "sidebar_bottom_bar": true,
+   "cards_per_row": 1,
+   "table_internal_scroll": [
+    270,
+    270
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "dark_1440": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 244,
+   "sidebar_bottom_bar": false,
+   "cards_per_row": 4,
+   "table_internal_scroll": [
+    1082,
+    1082
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "dark_1024": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 244,
+   "sidebar_bottom_bar": false,
+   "cards_per_row": 2,
+   "table_internal_scroll": [
+    666,
+    666
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "dark_768": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 78,
+   "sidebar_bottom_bar": false,
+   "cards_per_row": 2,
+   "table_internal_scroll": [
+    592,
+    592
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "dark_390": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 390,
+   "sidebar_bottom_bar": true,
+   "cards_per_row": 1,
+   "table_internal_scroll": [
+    324,
+    324
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  },
+  "dark_320": {
+   "Overview": true,
+   "Products": true,
+   "Insights": true,
+   "Settings": true,
+   "sidebar_w": 320,
+   "sidebar_bottom_bar": true,
+   "cards_per_row": 1,
+   "table_internal_scroll": [
+    270,
+    270
+   ],
+   "offscreen": 0,
+   "bell_panel_in_viewport": true,
+   "search_panel_in_viewport": true,
+   "console": []
+  }
+ }
+}

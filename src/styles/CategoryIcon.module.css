@@ -1,0 +1,37 @@
+.tile {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.md {
+  width: 36px;
+  height: 36px;
+}
+
+.lg {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+}
+
+.green {
+  background: var(--tint-green);
+  color: var(--ink-green);
+}
+
+.amber {
+  background: var(--tint-amber);
+  color: var(--ink-amber);
+}
+
+.teal {
+  background: var(--tint-teal);
+  color: var(--ink-teal);
+}
+
+.coral {
+  background: var(--tint-coral);
+  color: var(--ink-coral);
+}

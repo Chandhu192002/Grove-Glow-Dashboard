@@ -1,0 +1,69 @@
+.panel {
+  composes: card from './shared.module.css';
+}
+
+.title {
+  composes: cardTitle from './shared.module.css';
+}
+
+.note {
+  composes: cardSub from './shared.module.css';
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+  margin: var(--space-2) 0 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(80px, 28%) minmax(0, 1fr) 104px;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.label {
+  overflow-wrap: anywhere;
+}
+
+.bar {
+  width: 100%;
+  height: 10px;
+}
+
+.track {
+  fill: var(--surface-2);
+}
+
+.fill {
+  fill: var(--primary);
+}
+
+.value {
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.share {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .panel {
+    padding: var(--space-2);
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1fr) 104px;
+  }
+
+  .bar {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}

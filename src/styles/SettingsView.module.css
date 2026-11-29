@@ -1,0 +1,87 @@
+.stack {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 760px;
+}
+
+.themeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-top: var(--space-2);
+}
+
+.theme {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.list {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-2) 0;
+}
+
+.option {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: center;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.optionLabel {
+  font-weight: 600;
+  color: var(--heading);
+}
+
+label.optionLabel {
+  cursor: pointer;
+}
+
+.optionHelp {
+  grid-column: 2;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.themeRow .optionHelp {
+  grid-column: auto;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.facts dd {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .facts dd {
+    margin-bottom: 8px;
+  }
+}

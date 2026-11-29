@@ -1,0 +1,21 @@
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.select {
+  min-height: 36px;
+  font-size: 13px;
+}
+
+.chart {
+  flex: 1;
+  min-height: 280px;
+}
